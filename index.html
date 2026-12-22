@@ -99,10 +99,30 @@ url("assets/Travel-banner.png") center/cover no-repeat;transform:scale(1.01)}
   gap:16px;
 }
 .destination{position:relative;min-height:220px;border-radius:18px;overflow:hidden;color:#fff}
-.destination img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.35s}
+.destination img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:.35s;
+}
 .destination::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.78))}
 .destination:hover img{transform:scale(1.06)}
-.destination span{position:absolute;z-index:2;left:16px;bottom:14px;font-weight:800;font-size:17px}
+.destination span{
+  position:absolute;
+  z-index:2;
+  left:16px;
+  right:12px;
+  bottom:14px;
+  font-weight:800;
+  font-size:17px;
+  line-height:1.4;
+  white-space:normal;
+  overflow-wrap:break-word;
+  text-shadow:0 2px 5px rgba(0,0,0,.8);
+}
 .contracts{background:linear-gradient(90deg,rgba(4,24,55,.95),rgba(4,24,55,.67)),url("assets/Contracts-background.jpg") center/cover;border-radius:26px;color:#fff;padding:55px}
 .contracts h2{margin-top:5px}
 .contract-grid{grid-template-columns:repeat(4,1fr);margin-top:28px}
