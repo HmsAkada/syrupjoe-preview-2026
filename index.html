@@ -459,7 +459,9 @@ document.getElementById('inquiryForm').addEventListener('submit',function(e){
   ].join('\n');
   window.open('https://wa.me/2347066340092?text='+encodeURIComponent(msg),'_blank');
 });
-document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('year').textContent
+  =
+    new Date().getFullYear();
 </script>
 </body>
 </html>
